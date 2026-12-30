@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Mvc.Filters;
 using WebAPI_Demo.Models;
 using WebAPI_Demo.Models.Repositories;
 
-namespace WebAPI_Demo.Filters
+namespace WebAPI_Demo.Filters.ActionFilters
 {
     public class Shirt_ValidateCreateShirtFilterAttribute: ActionFilterAttribute
     {

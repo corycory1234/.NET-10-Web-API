@@ -70,5 +70,15 @@
             shirtToUpdate.Size = shirt.Size;
             shirtToUpdate.Gender = shirt.Gender;
         }
+
+        // 7. DELETE - 刪除襯衫
+        public static void DeleteShirt(int shirtId)
+        {
+            var shirt = GetShirtById(shirtId);
+            if(shirt != null)
+            {
+                shirts.Remove(shirt);
+            }
+        }
     }
 }
